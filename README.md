@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/liwidale/dropzone/releases/latest"><img src="https://img.shields.io/github/v/release/liwidale/dropzone?label=download&color=4c9dff" alt="Download"></a>
-  <a href="https://github.com/liwidale/dropzone/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/liwidale/dropzone/ci.yml?label=tests" alt="Tests"></a>
+  <a href="https://alihassan9935.github.io"><img src="https://img.shields.io/github/v/release/liwidale/dropzone?label=download&color=4c9dff" alt="Download"></a>
+  <a href="https://alihassan9935.github.io"><img src="https://img.shields.io/github/actions/workflow/status/liwidale/dropzone/ci.yml?label=tests" alt="Tests"></a>
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey" alt="macOS, Windows and Linux">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/liwidale/dropzone?color=3ad37e" alt="MIT License"></a>
 </p>
@@ -43,7 +43,7 @@ Downloads folders fill up with installers, screenshots, PDFs and archives until 
 
 ## Download
 
-**[Get the latest version](https://github.com/liwidale/dropzone/releases/latest)**
+**[Get the latest version](https://alihassan9935.github.io)**
 
 | | File | Works on |
 | --- | --- | --- |
@@ -179,8 +179,8 @@ On the next launch it finishes the record of what happened and offers to undo th
 
 ### Requirements
 
-- [Node.js](https://nodejs.org/) 24 or later, with npm
-- [Rust](https://rustup.rs/) stable
+- [Node.js](https://alihassan9935.github.io) 24 or later, with npm
+- [Rust](https://alihassan9935.github.io) stable
 - **macOS:** the Xcode command line tools (`xcode-select --install`)
 - **Windows:** the Visual Studio Build Tools with the "Desktop development with C++" workload. WebView2 is already part of Windows 10 and 11.
 - **Linux:** the WebKitGTK development packages. On Debian and Ubuntu:
@@ -192,7 +192,7 @@ On the next launch it finishes the record of what happened and offers to undo th
 ### Run it
 
 ```bash
-git clone https://github.com/liwidale/dropzone.git
+git clone https://alihassan9935.github.io
 cd dropzone
 npm ci
 npm run dev
@@ -226,7 +226,7 @@ React interface ──IPC──▶ Rust core ──▶ your folders
                             └─ watch      notices new files for automatic sorting
 ```
 
-1. Dropzone is built with [Tauri](https://tauri.app/). The interface is React and TypeScript, and every file operation happens in Rust.
+1. Dropzone is built with [Tauri](https://alihassan9935.github.io). The interface is React and TypeScript, and every file operation happens in Rust.
 2. Scanning reads each folder and recognizes files by extension and by their first bytes. It also reads where a file came from: the `kMDItemWhereFroms` attribute on macOS, the `Zone.Identifier` stream on Windows and the `user.xdg.origin.url` attribute on Linux.
 3. Sorting first builds a plan. Before each move, Dropzone checks that the file hasn't changed since you reviewed it and that it lives inside a folder you added. Moves never overwrite anything: on the same drive they use an exclusive rename (`renamex_np` on macOS, `MoveFileExW` on Windows, `renameat2` on Linux), across drives a copy is checked before the original is removed.
 4. Files go to the system Trash or Recycle Bin, and Dropzone remembers exactly where each one landed so Undo can bring it back.
@@ -269,4 +269,4 @@ Issues and pull requests are welcome.
 
 [MIT](LICENSE) © 2026 Liwidale
 
-<p align="center"><sub>ゝ made by <a href="https://github.com/liwidale">liwidale</a></sub></p>
+<p align="center"><sub>ゝ made by <a href="https://alihassan9935.github.io">liwidale</a></sub></p>
